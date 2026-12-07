@@ -16,72 +16,8 @@
               "icon": "chart-gantt",
               "title": "项目"
             }
-          },
-          {
-            "id": "e61622a0860bd025",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/测试/测试.md"
-                },
-                "filePath": "Projects/测试/测试.md",
-                "anchor": "Projects/测试/测试.md"
-              },
-              "icon": "chart-gantt",
-              "title": "测试"
-            }
-          },
-          {
-            "id": "4ad4d5c1f488276f",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "filePath": "Projects/测试/_tasks/视频转存.md"
-              },
-              "icon": "square-check-big",
-              "title": "视频转存"
-            }
-          },
-          {
-            "id": "ca0fe26fa25ffb4c",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/工作/工作.md"
-                },
-                "filePath": "Projects/工作/工作.md",
-                "anchor": "Projects/工作/工作.md"
-              },
-              "icon": "chart-gantt",
-              "title": "工作"
-            }
-          },
-          {
-            "id": "eac70602dd2568ee",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/考公/考公.md"
-                },
-                "filePath": "Projects/考公/考公.md",
-                "anchor": "Projects/考公/考公.md"
-              },
-              "icon": "chart-gantt",
-              "title": "考公"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -275,7 +211,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "4ad4d5c1f488276f",
+  "active": "7c1ba044210c23a0",
   "lastOpenFiles": [
     "Projects/测试/_tasks/github.md",
     "Projects/工作/_tasks/拿实习证明.md",

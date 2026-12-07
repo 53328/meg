@@ -229,13 +229,7 @@
     "filter": {},
     "sort": [],
     "group": "folder",
-    "activeViewId": null,
-    "fields": [
-      "tasks",
-      "members",
-      "progress",
-      "due"
-    ]
+    "activeViewId": null
   },
   "projectListViews": [],
   "localApiEnabled": true,
