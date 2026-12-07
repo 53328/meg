@@ -97,7 +97,11 @@
   "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {
-    "Projects/测试/测试.md": []
+    "Projects/测试/测试.md": [],
+    "Projects/考公/考公.md": [
+      "o7wr2xxhmxd992wf",
+      "ijupebgdmxd99dga"
+    ]
   },
   "collapsedProjects": [],
   "showArchivedProjects": false,
