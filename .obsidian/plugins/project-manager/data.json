@@ -103,7 +103,7 @@
       "sort": [
         {
           "key": "title",
-          "dir": "desc"
+          "dir": "asc"
         }
       ],
       "group": {
@@ -114,16 +114,61 @@
           "visible": [
             "title",
             "status",
+            "priority",
             "assignees",
             "due",
             "progress",
+            "time",
             "cf:y20h37g1mxd1pn15"
           ],
           "widths": {
-            "status": 98,
-            "assignees": 39,
-            "due": 52,
-            "progress": 196
+            "status": 121,
+            "assignees": 32,
+            "due": 70,
+            "progress": 201,
+            "priority": 74,
+            "cf:y20h37g1mxd1pn15": 292
+          }
+        }
+      },
+      "ganttGranularity": "week",
+      "nonWorkingDays": {}
+    },
+    "project:Projects/考公/考公.md": {
+      "filter": {
+        "conditions": [],
+        "showArchived": false
+      },
+      "activeSavedViewId": null,
+      "sort": [
+        {
+          "key": "priority",
+          "dir": "asc"
+        }
+      ],
+      "group": {
+        "field": "status"
+      },
+      "fields": {
+        "table": {
+          "visible": [
+            "title",
+            "status",
+            "priority",
+            "assignees",
+            "due",
+            "progress",
+            "time",
+            "cf:y20h37g1mxd1pn15"
+          ],
+          "widths": {
+            "status": 79,
+            "priority": 70,
+            "assignees": 267,
+            "due": 249,
+            "cf:y20h37g1mxd1pn15": 185,
+            "progress": 227,
+            "time": 150
           }
         }
       },
@@ -136,8 +181,8 @@
   "collapsedTasks": {
     "Projects/测试/测试.md": [],
     "Projects/考公/考公.md": [
-      "o7wr2xxhmxd992wf",
-      "ijupebgdmxd99dga"
+      "ijupebgdmxd99dga",
+      "o7wr2xxhmxd992wf"
     ],
     "Projects/学校/学校.md": []
   },

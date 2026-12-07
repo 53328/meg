@@ -18,20 +18,20 @@
             }
           },
           {
-            "id": "97f6e1ea9e4328cf",
+            "id": "eac70602dd2568ee",
             "type": "leaf",
             "state": {
               "type": "pm-project",
               "state": {
                 "scope": {
                   "kind": "project",
-                  "path": "Projects/学校/学校.md"
+                  "path": "Projects/考公/考公.md"
                 },
-                "filePath": "Projects/学校/学校.md",
-                "anchor": "Projects/学校/学校.md"
+                "filePath": "Projects/考公/考公.md",
+                "anchor": "Projects/考公/考公.md"
               },
               "icon": "chart-gantt",
-              "title": "学校"
+              "title": "考公"
             }
           }
         ],
@@ -229,7 +229,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "97f6e1ea9e4328cf",
+  "active": "eac70602dd2568ee",
   "lastOpenFiles": [
     "Projects/考公/_tasks/学校卷子.md",
     "Projects/考公/_tasks/考后复盘.md",
