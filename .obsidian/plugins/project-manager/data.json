@@ -90,7 +90,7 @@
   "autoSchedule": true,
   "pullForwardOnEarlyFinish": false,
   "saveTaskOnClose": true,
-  "taskEditorSurface": "modal",
+  "taskEditorSurface": "tab",
   "editorSaveModifier": "Shift",
   "projectSurface": "overview",
   "projectFilters": {},
@@ -106,7 +106,7 @@
     "activeViewId": null
   },
   "projectListViews": [],
-  "localApiEnabled": false,
+  "localApiEnabled": true,
   "localApiPort": 27223,
   "localApiToken": "96df1682f6e847bc910e3875d931d2a2a9c7098372794689",
   "showReleaseNotes": true,
