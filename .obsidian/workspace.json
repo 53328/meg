@@ -35,15 +35,16 @@
             }
           },
           {
-            "id": "953ead4d050a6481",
+            "id": "688279e28bf9398b",
             "type": "leaf",
             "state": {
               "type": "pm-task",
               "state": {
-                "filePath": "Projects/测试/_tasks/服务器管理.md"
+                "projectPath": "Projects/测试/测试.md",
+                "parentId": "xg8n92f7mxd9gxpn"
               },
               "icon": "square-check-big",
-              "title": "服务器管理"
+              "title": "新任务"
             }
           },
           {
@@ -275,7 +276,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "953ead4d050a6481",
+  "active": "688279e28bf9398b",
   "lastOpenFiles": [
     "Projects/工作/_tasks/拿实习证明.md",
     "Projects/考公/_tasks/学校卷子.md",
