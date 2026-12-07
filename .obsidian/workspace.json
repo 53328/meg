@@ -18,24 +18,37 @@
             }
           },
           {
-            "id": "bd16fff0308b9e39",
+            "id": "7009ecf819757fb7",
             "type": "leaf",
             "state": {
               "type": "pm-project",
               "state": {
                 "scope": {
                   "kind": "project",
-                  "path": "Projects/测试/测试.md"
+                  "path": "Projects/考公/考公.md"
                 },
-                "filePath": "Projects/测试/测试.md",
-                "anchor": "Projects/测试/测试.md"
+                "filePath": "Projects/考公/考公.md",
+                "anchor": "Projects/考公/考公.md"
               },
               "icon": "chart-gantt",
-              "title": "测试"
+              "title": "考公"
+            }
+          },
+          {
+            "id": "355ad73f863231af",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "projectPath": "Projects/考公/考公.md",
+                "parentId": "ijupebgdmxd99dga"
+              },
+              "icon": "square-check-big",
+              "title": "新任务"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -229,10 +242,36 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "bd16fff0308b9e39",
+  "active": "355ad73f863231af",
   "lastOpenFiles": [
-    "Projects/测试/_tasks/开题报告.md",
-    "Projects/测试/_tasks/学校——论文.md",
+    "Projects/测试/_tasks/服务器管理.md",
+    "Projects/测试/_tasks/token管理.md",
+    "Projects/测试/_tasks/视频转存.md",
+    "Projects/测试/_tasks/还原winxp.md",
+    "Projects/学校/_tasks/开题报告.md",
+    "Projects/学校/学校.md",
+    "Projects/学校/_tasks/附近的工作.md",
+    "Projects/学校/_tasks",
+    "Projects/学校",
+    "Projects/工作/_tasks/附近的工作.md",
+    "Projects/工作/工作.md",
+    "Projects/工作/_tasks/开题报告.md",
+    "Projects/工作/_tasks/学校——论文.md",
+    "Projects/工作/_tasks/在村子里.md",
+    "Projects/工作/_tasks",
+    "Projects/工作",
+    "Projects/考公/_tasks/申论.md",
+    "Projects/考公/_tasks/行测.md",
+    "Projects/考公/_tasks/报名省考.md",
+    "Projects/考公/_tasks/查看国考.md",
+    "Projects/考公/考公.md",
+    "Projects/考公/_tasks/开题报告.md",
+    "Projects/考公/_tasks/学校——论文.md",
+    "Projects/考公/_tasks/在村子里.md",
+    "Projects/考公/_tasks",
+    "Projects/考公",
+    "Projects/学校/_tasks/开题报告 1.md",
+    "Projects/学校/_tasks/学校——论文.md",
     "Projects/测试/测试.md",
     "Projects/测试/_tasks/在村子里.md",
     "Projects/测试项目-商量/_tasks/新任务.md",
@@ -240,34 +279,8 @@
     "Projects/测试",
     "Projects",
     "行测经验.md",
-    "未命名.md",
     "申论/配套问题.md.mstudy.json",
-    "_marginstudy-recovery/pending-annotations-a3ea0187734895c97630b08f43c54c825f7e83d984c34603c9935159a6c634c4-device-rolling-000001.json",
-    "People/a.md",
-    "_marginstudy-recovery/pending-main-device-rolling-000001.json",
-    "_marginstudy-recovery",
-    "MarginStudyBackups/2026-12-07T07-40-51-643Z-backup-mxcyo2t7-06exjv/manifest.json",
-    "MarginStudyBackups/2026-12-07T07-40-51-643Z-backup-mxcyo2t7-06exjv/data.json",
-    "MarginStudyBackups/2026-12-07T07-40-51-643Z-backup-mxcyo2t7-06exjv/files",
     "未命名.canvas",
-    "配套方法.md",
-    "技术笔记-Clippy汉化与远程推理.md",
-    "People/admin.md",
-    "未命名 1.canvas",
-    "材料.md",
-    "大作文(不跑题+字数够=50分保底).md",
-    "web未处理项目.md",
-    "日记/2026-10-04.md",
-    "xmind/安神的思维导图.md",
-    "2027届选调生报考决策指南.md",
-    "xmind/未命名.md",
-    "申论/申论经验.md",
-    "申论/配套问题.md",
-    "申论/规范词.md",
-    "README.md",
-    "政常语积累.md",
-    "啥啊.md",
-    "2026-10-03.md",
-    "未命名思维导图.md"
+    "未命名 1.canvas"
   ]
 }
