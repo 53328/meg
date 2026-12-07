@@ -96,7 +96,9 @@
   "projectFilters": {},
   "defaultFields": {},
   "scopeViews": {},
-  "collapsedTasks": {},
+  "collapsedTasks": {
+    "Projects/测试/测试.md": []
+  },
   "collapsedProjects": [],
   "showArchivedProjects": false,
   "projectList": {

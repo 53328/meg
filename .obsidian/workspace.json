@@ -33,38 +33,9 @@
               "icon": "chart-gantt",
               "title": "测试"
             }
-          },
-          {
-            "id": "c1afb85fcd3aafb1",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "projectPath": "Projects/测试/测试.md",
-                "parentId": null
-              },
-              "icon": "square-check-big",
-              "title": "新任务"
-            }
-          },
-          {
-            "id": "1323148344a57062",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/测试项目-商量/测试项目-商量.md"
-                },
-                "anchor": "Projects/测试项目-商量/测试项目-商量.md"
-              },
-              "icon": "chart-gantt",
-              "title": "项目"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -258,8 +229,10 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "c1afb85fcd3aafb1",
+  "active": "bd16fff0308b9e39",
   "lastOpenFiles": [
+    "Projects/测试/_tasks/开题报告.md",
+    "Projects/测试/_tasks/学校——论文.md",
     "Projects/测试/测试.md",
     "Projects/测试/_tasks/在村子里.md",
     "Projects/测试项目-商量/_tasks/新任务.md",
@@ -295,7 +268,6 @@
     "政常语积累.md",
     "啥啊.md",
     "2026-10-03.md",
-    "未命名思维导图.md",
-    "2026-09-25.md"
+    "未命名思维导图.md"
   ]
 }
