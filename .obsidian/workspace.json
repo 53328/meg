@@ -35,16 +35,15 @@
             }
           },
           {
-            "id": "688279e28bf9398b",
+            "id": "4ad4d5c1f488276f",
             "type": "leaf",
             "state": {
               "type": "pm-task",
               "state": {
-                "projectPath": "Projects/测试/测试.md",
-                "parentId": "xg8n92f7mxd9gxpn"
+                "filePath": "Projects/测试/_tasks/视频转存.md"
               },
               "icon": "square-check-big",
-              "title": "新任务"
+              "title": "视频转存"
             }
           },
           {
@@ -276,8 +275,9 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "688279e28bf9398b",
+  "active": "4ad4d5c1f488276f",
   "lastOpenFiles": [
+    "Projects/测试/_tasks/github.md",
     "Projects/工作/_tasks/拿实习证明.md",
     "Projects/考公/_tasks/学校卷子.md",
     "Projects/考公/_tasks/考后复盘.md",
@@ -309,7 +309,6 @@
     "Projects/考公",
     "Projects/学校/_tasks/开题报告 1.md",
     "Projects/学校/_tasks/学校——论文.md",
-    "Projects/测试/测试.md",
     "Projects/测试/_tasks",
     "Projects/测试",
     "Projects",

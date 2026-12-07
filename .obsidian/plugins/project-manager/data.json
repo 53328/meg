@@ -214,10 +214,12 @@
   "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {
-    "Projects/测试/测试.md": [],
+    "Projects/测试/测试.md": [
+      "xg8n92f7mxd9gxpn"
+    ],
     "Projects/考公/考公.md": [
-      "ijupebgdmxd99dga",
-      "o7wr2xxhmxd992wf"
+      "o7wr2xxhmxd992wf",
+      "ijupebgdmxd99dga"
     ],
     "Projects/学校/学校.md": []
   },

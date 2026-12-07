@@ -12,10 +12,13 @@ due: ""
 progress: 0
 assignees: []
 tags: []
-subtaskIds: []
+subtaskIds: ["[[github|github]]"]
 dependencies: []
 createdAt: "2026-12-07T12:43:14.219Z"
 updatedAt: "2026-12-07T12:43:14.219Z"
 ---
 
 Project: [[../测试|测试]]
+
+## Subtasks
+- [ ] [[github|github]]
