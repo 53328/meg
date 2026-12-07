@@ -16,8 +16,51 @@
               "icon": "chart-gantt",
               "title": "项目"
             }
+          },
+          {
+            "id": "1323148344a57062",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/测试项目-商量/测试项目-商量.md"
+                },
+                "filePath": "Projects/测试项目-商量/测试项目-商量.md",
+                "anchor": "Projects/测试项目-商量/测试项目-商量.md"
+              },
+              "icon": "chart-gantt",
+              "title": "测试项目-商量"
+            }
+          },
+          {
+            "id": "348c4c637be9c016",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "projectPath": "Projects/测试项目-商量/测试项目-商量.md",
+                "parentId": null
+              },
+              "icon": "square-check-big",
+              "title": "新任务"
+            }
+          },
+          {
+            "id": "c8196e5041832a87",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project-overview",
+              "state": {
+                "filePath": "Projects/测试项目-商量/测试项目-商量.md"
+              },
+              "icon": "gauge",
+              "title": "测试项目-商量"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -211,7 +254,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "7c1ba044210c23a0",
+  "active": "348c4c637be9c016",
   "lastOpenFiles": [
     "Projects/测试项目-商量/测试项目-商量.md",
     "Projects/测试项目-商量/_tasks",
