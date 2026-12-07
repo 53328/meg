@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "技术笔记-Clippy汉化与远程推理"
             }
+          },
+          {
+            "id": "be38ef67bc18e330",
+            "type": "leaf",
+            "state": {
+              "type": "pm-dashboard",
+              "state": {},
+              "icon": "chart-gantt",
+              "title": "项目"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -210,11 +221,17 @@
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
       "obsidian-git:Open Git source control": false,
-      "random-note:开始漫游笔记": false
+      "random-note:开始漫游笔记": false,
+      "project-manager:项目管理器": false
     }
   },
-  "active": "538e324aaf46c365",
+  "active": "be38ef67bc18e330",
   "lastOpenFiles": [
+    "People/admin.md",
+    "People",
+    "未命名 1.canvas",
+    "未命名.md",
+    "技术笔记-Clippy汉化与远程推理.md",
     "材料.md",
     "大作文(不跑题+字数够=50分保底).md",
     "配套方法.md",
@@ -230,7 +247,6 @@
     "行测经验.md",
     "README.md",
     "政常语积累.md",
-    "未命名.md",
     "啥啊.md",
     "2026-10-03.md",
     "日记",
@@ -242,7 +258,6 @@
     "xmind",
     "未命名 3.base",
     "未命名 2.base",
-    "未命名 1.canvas",
     "新建 文本文档.txt"
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "projectsFolder": "Projects",
+  "peopleFolder": "People",
+  "excludedFolders": [],
+  "defaultView": "table",
+  "ganttGranularity": "week",
+  "ganttWeekLabel": "weekNumber",
+  "holidays": [],
+  "statuses": [
+    {
+      "id": "todo",
+      "label": "待办",
+      "color": "#8a94a0",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "in-progress",
+      "label": "进行中",
+      "color": "#8b72be",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "blocked",
+      "label": "受阻",
+      "color": "#c47070",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "review",
+      "label": "审核中",
+      "color": "#b8a06b",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "done",
+      "label": "已完成",
+      "color": "#79b58d",
+      "icon": "",
+      "complete": true
+    },
+    {
+      "id": "cancelled",
+      "label": "已取消",
+      "color": "#767491",
+      "icon": "",
+      "complete": true
+    }
+  ],
+  "priorities": [
+    {
+      "id": "critical",
+      "label": "紧急",
+      "color": "#c47070",
+      "icon": ""
+    },
+    {
+      "id": "high",
+      "label": "高",
+      "color": "#b8a06b",
+      "icon": ""
+    },
+    {
+      "id": "medium",
+      "label": "中",
+      "color": "#8a94a0",
+      "icon": ""
+    },
+    {
+      "id": "low",
+      "label": "低",
+      "color": "#79b58d",
+      "icon": ""
+    }
+  ],
+  "priorityIcons": "chevrons",
+  "customFields": [],
+  "globalTeamMembers": [],
+  "showSubtreeConnections": true,
+  "lineBorders": "none",
+  "showTagColors": true,
+  "dateFormat": "",
+  "notificationsEnabled": true,
+  "notificationLeadDays": 2,
+  "autoArchiveDays": 0,
+  "lastAutoArchiveDate": "",
+  "autoSchedule": true,
+  "pullForwardOnEarlyFinish": false,
+  "saveTaskOnClose": true,
+  "taskEditorSurface": "modal",
+  "editorSaveModifier": "Shift",
+  "projectSurface": "overview",
+  "projectFilters": {},
+  "defaultFields": {},
+  "scopeViews": {},
+  "collapsedTasks": {},
+  "collapsedProjects": [],
+  "showArchivedProjects": false,
+  "projectList": {
+    "filter": {},
+    "sort": [],
+    "group": "none",
+    "activeViewId": null
+  },
+  "projectListViews": [],
+  "localApiEnabled": false,
+  "localApiPort": 27223,
+  "localApiToken": "96df1682f6e847bc910e3875d931d2a2a9c7098372794689",
+  "showReleaseNotes": true,
+  "lastSeenVersion": "2.6.0"
+}
