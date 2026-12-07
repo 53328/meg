@@ -2,7 +2,7 @@
   "projectsFolder": "Projects",
   "peopleFolder": "People",
   "excludedFolders": [],
-  "defaultView": "table",
+  "defaultView": "kanban",
   "ganttGranularity": "week",
   "ganttWeekLabel": "weekNumber",
   "holidays": [],

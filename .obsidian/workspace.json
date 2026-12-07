@@ -30,9 +30,19 @@
               "icon": "chart-gantt",
               "title": "项目"
             }
+          },
+          {
+            "id": "2e62cd56c5f11ba3",
+            "type": "leaf",
+            "state": {
+              "type": "pm-dashboard",
+              "state": {},
+              "icon": "chart-gantt",
+              "title": "项目"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -187,8 +197,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           },
           {
@@ -225,17 +235,17 @@
       "project-manager:项目管理器": false
     }
   },
-  "active": "be38ef67bc18e330",
+  "active": "2e62cd56c5f11ba3",
   "lastOpenFiles": [
+    "未命名.canvas",
+    "配套方法.md",
+    "技术笔记-Clippy汉化与远程推理.md",
     "People/admin.md",
     "People",
     "未命名 1.canvas",
     "未命名.md",
-    "技术笔记-Clippy汉化与远程推理.md",
     "材料.md",
     "大作文(不跑题+字数够=50分保底).md",
-    "配套方法.md",
-    "未命名.canvas",
     "web未处理项目.md",
     "日记/2026-10-04.md",
     "xmind/安神的思维导图.md",
