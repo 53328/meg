@@ -18,6 +18,35 @@
             }
           },
           {
+            "id": "e61622a0860bd025",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/测试/测试.md"
+                },
+                "filePath": "Projects/测试/测试.md",
+                "anchor": "Projects/测试/测试.md"
+              },
+              "icon": "chart-gantt",
+              "title": "测试"
+            }
+          },
+          {
+            "id": "953ead4d050a6481",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "filePath": "Projects/测试/_tasks/服务器管理.md"
+              },
+              "icon": "square-check-big",
+              "title": "服务器管理"
+            }
+          },
+          {
             "id": "ca0fe26fa25ffb4c",
             "type": "leaf",
             "state": {
@@ -32,19 +61,6 @@
               },
               "icon": "chart-gantt",
               "title": "工作"
-            }
-          },
-          {
-            "id": "00b1326ec0b89039",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "projectPath": "Projects/工作/工作.md",
-                "parentId": null
-              },
-              "icon": "square-check-big",
-              "title": "新任务"
             }
           },
           {
@@ -259,8 +275,9 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "00b1326ec0b89039",
+  "active": "953ead4d050a6481",
   "lastOpenFiles": [
+    "Projects/工作/_tasks/拿实习证明.md",
     "Projects/考公/_tasks/学校卷子.md",
     "Projects/考公/_tasks/考后复盘.md",
     "Projects/测试/_tasks/服务器管理.md",
@@ -292,7 +309,6 @@
     "Projects/学校/_tasks/开题报告 1.md",
     "Projects/学校/_tasks/学校——论文.md",
     "Projects/测试/测试.md",
-    "Projects/测试/_tasks/在村子里.md",
     "Projects/测试/_tasks",
     "Projects/测试",
     "Projects",
