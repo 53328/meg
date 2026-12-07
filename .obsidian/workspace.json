@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ea8e7fece94bed0b",
+        "id": "00dcb5b362c51ad7",
         "type": "tabs",
         "children": [
           {
-            "id": "ce33b0378bd328a0",
+            "id": "f350c0edbee381bc",
             "type": "leaf",
             "state": {
-              "type": "pm-dashboard",
+              "type": "empty",
               "state": {},
-              "icon": "chart-gantt",
-              "title": "项目"
+              "icon": "lucide-file",
+              "title": "新标签页"
             }
           }
         ]
@@ -211,7 +211,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "ce33b0378bd328a0",
+  "active": "f350c0edbee381bc",
   "lastOpenFiles": [
     "申论/配套问题.md.mstudy.json",
     "_marginstudy-recovery/pending-annotations-a3ea0187734895c97630b08f43c54c825f7e83d984c34603c9935159a6c634c4-device-rolling-000001.json",

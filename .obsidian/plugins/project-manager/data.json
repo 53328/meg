@@ -2,7 +2,7 @@
   "projectsFolder": "Projects",
   "peopleFolder": "People",
   "excludedFolders": [],
-  "defaultView": "kanban",
+  "defaultView": "table",
   "ganttGranularity": "week",
   "ganttWeekLabel": "weekNumber",
   "holidays": [],
@@ -103,12 +103,18 @@
     "filter": {},
     "sort": [],
     "group": "none",
-    "activeViewId": null
+    "activeViewId": null,
+    "fields": [
+      "tasks",
+      "members",
+      "progress",
+      "due"
+    ]
   },
   "projectListViews": [],
   "localApiEnabled": true,
   "localApiPort": 27223,
-  "localApiToken": "96df1682f6e847bc910e3875d931d2a2a9c7098372794689",
+  "localApiToken": "a9d64bd5c138f536942158a5e6d39e4c9cd1b428ec1fa50b",
   "showReleaseNotes": true,
   "lastSeenVersion": "2.6.0"
 }
