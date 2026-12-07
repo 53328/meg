@@ -18,6 +18,36 @@
             }
           },
           {
+            "id": "ca0fe26fa25ffb4c",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/工作/工作.md"
+                },
+                "filePath": "Projects/工作/工作.md",
+                "anchor": "Projects/工作/工作.md"
+              },
+              "icon": "chart-gantt",
+              "title": "工作"
+            }
+          },
+          {
+            "id": "00b1326ec0b89039",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "projectPath": "Projects/工作/工作.md",
+                "parentId": null
+              },
+              "icon": "square-check-big",
+              "title": "新任务"
+            }
+          },
+          {
             "id": "eac70602dd2568ee",
             "type": "leaf",
             "state": {
@@ -35,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -229,7 +259,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "eac70602dd2568ee",
+  "active": "00b1326ec0b89039",
   "lastOpenFiles": [
     "Projects/考公/_tasks/学校卷子.md",
     "Projects/考公/_tasks/考后复盘.md",
