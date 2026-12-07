@@ -8,13 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f350c0edbee381bc",
+            "id": "7c1ba044210c23a0",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "pm-dashboard",
               "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "icon": "chart-gantt",
+              "title": "项目"
             }
           }
         ]
@@ -211,8 +211,10 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "f350c0edbee381bc",
+  "active": "7c1ba044210c23a0",
   "lastOpenFiles": [
+    "行测经验.md",
+    "未命名.md",
     "申论/配套问题.md.mstudy.json",
     "_marginstudy-recovery/pending-annotations-a3ea0187734895c97630b08f43c54c825f7e83d984c34603c9935159a6c634c4-device-rolling-000001.json",
     "People/a.md",
@@ -229,7 +231,6 @@
     "People/admin.md",
     "People",
     "未命名 1.canvas",
-    "未命名.md",
     "材料.md",
     "大作文(不跑题+字数够=50分保底).md",
     "web未处理项目.md",
@@ -240,12 +241,10 @@
     "申论/申论经验.md",
     "申论/配套问题.md",
     "申论/规范词.md",
-    "行测经验.md",
     "README.md",
     "政常语积累.md",
     "啥啊.md",
     "2026-10-03.md",
-    "日记",
     "未命名思维导图.md",
     "2026-09-25.md"
   ]

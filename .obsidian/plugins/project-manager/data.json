@@ -102,7 +102,7 @@
   "projectList": {
     "filter": {},
     "sort": [],
-    "group": "none",
+    "group": "folder",
     "activeViewId": null,
     "fields": [
       "tasks",
