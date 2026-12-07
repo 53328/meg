@@ -93,7 +93,44 @@
   "taskEditorSurface": "tab",
   "editorSaveModifier": "Shift",
   "projectSurface": "overview",
-  "projectFilters": {},
+  "projectFilters": {
+    "project:Projects/学校/学校.md": {
+      "filter": {
+        "conditions": [],
+        "showArchived": false
+      },
+      "activeSavedViewId": null,
+      "sort": [
+        {
+          "key": "title",
+          "dir": "desc"
+        }
+      ],
+      "group": {
+        "field": "status"
+      },
+      "fields": {
+        "table": {
+          "visible": [
+            "title",
+            "status",
+            "assignees",
+            "due",
+            "progress",
+            "cf:y20h37g1mxd1pn15"
+          ],
+          "widths": {
+            "status": 98,
+            "assignees": 39,
+            "due": 52,
+            "progress": 196
+          }
+        }
+      },
+      "ganttGranularity": "week",
+      "nonWorkingDays": {}
+    }
+  },
   "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {
@@ -102,9 +139,7 @@
       "o7wr2xxhmxd992wf",
       "ijupebgdmxd99dga"
     ],
-    "Projects/学校/学校.md": [
-      "zkmfsan6mxd1tsaw"
-    ]
+    "Projects/学校/学校.md": []
   },
   "collapsedProjects": [],
   "showArchivedProjects": false,

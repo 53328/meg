@@ -33,38 +33,9 @@
               "icon": "chart-gantt",
               "title": "学校"
             }
-          },
-          {
-            "id": "ee791981c17c3965",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "filePath": "Projects/学校/_tasks/开题报告.md"
-              },
-              "icon": "square-check-big",
-              "title": "开题报告"
-            }
-          },
-          {
-            "id": "7009ecf819757fb7",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/考公/考公.md"
-                },
-                "filePath": "Projects/考公/考公.md",
-                "anchor": "Projects/考公/考公.md"
-              },
-              "icon": "chart-gantt",
-              "title": "考公"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -258,7 +229,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "ee791981c17c3965",
+  "active": "97f6e1ea9e4328cf",
   "lastOpenFiles": [
     "Projects/考公/_tasks/学校卷子.md",
     "Projects/考公/_tasks/考后复盘.md",
