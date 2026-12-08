@@ -16,8 +16,77 @@
               "icon": "chart-gantt",
               "title": "项目"
             }
+          },
+          {
+            "id": "1149c50f92d3e604",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/生活/生活.md"
+                },
+                "filePath": "Projects/生活/生活.md",
+                "anchor": "Projects/生活/生活.md"
+              },
+              "icon": "chart-gantt",
+              "title": "生活"
+            }
+          },
+          {
+            "id": "411a855dc9e0c448",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/考公/考公.md"
+                },
+                "filePath": "Projects/考公/考公.md",
+                "anchor": "Projects/考公/考公.md"
+              },
+              "icon": "chart-gantt",
+              "title": "考公"
+            }
+          },
+          {
+            "id": "6eb67de353467dbe",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/工作/工作.md"
+                },
+                "filePath": "Projects/工作/工作.md",
+                "anchor": "Projects/工作/工作.md"
+              },
+              "icon": "chart-gantt",
+              "title": "工作"
+            }
+          },
+          {
+            "id": "f1c5d41901bdf5dd",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/学校/学校.md"
+                },
+                "filePath": "Projects/学校/学校.md",
+                "anchor": "Projects/学校/学校.md"
+              },
+              "icon": "chart-gantt",
+              "title": "学校"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,7 +280,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "7c1ba044210c23a0",
+  "active": "1149c50f92d3e604",
   "lastOpenFiles": [
     "Projects/工作/工作.md",
     "行测/行测经验.md",
