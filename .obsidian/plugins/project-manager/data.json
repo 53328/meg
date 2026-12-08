@@ -174,49 +174,11 @@
       },
       "ganttGranularity": "week",
       "nonWorkingDays": {}
-    },
-    "project:Projects/测试/测试.md": {
-      "filter": {
-        "conditions": [],
-        "showArchived": false
-      },
-      "activeSavedViewId": null,
-      "sort": [
-        {
-          "key": "status",
-          "dir": "asc"
-        }
-      ],
-      "group": {
-        "field": "status"
-      },
-      "fields": {
-        "table": {
-          "visible": [
-            "title",
-            "status",
-            "priority",
-            "assignees",
-            "due",
-            "progress",
-            "time",
-            "cf:y20h37g1mxd1pn15"
-          ],
-          "widths": {
-            "cf:y20h37g1mxd1pn15": 170
-          }
-        }
-      },
-      "ganttGranularity": "week",
-      "nonWorkingDays": {}
     }
   },
   "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {
-    "Projects/测试/测试.md": [
-      "xg8n92f7mxd9gxpn"
-    ],
     "Projects/考公/考公.md": [
       "o7wr2xxhmxd992wf",
       "ijupebgdmxd99dga"
