@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7c1ba044210c23a0",
-            "type": "leaf",
-            "state": {
-              "type": "pm-dashboard",
-              "state": {},
-              "icon": "chart-gantt",
-              "title": "项目"
-            }
-          },
-          {
             "id": "1149c50f92d3e604",
             "type": "leaf",
             "state": {
@@ -69,7 +59,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -264,7 +254,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "1149c50f92d3e604",
+  "active": "f1c5d41901bdf5dd",
   "lastOpenFiles": [
     "Projects/工作/工作.md",
     "行测/行测经验.md",
