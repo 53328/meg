@@ -58,7 +58,8 @@
               "title": "学校"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -253,7 +254,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "1149c50f92d3e604",
+  "active": "6eb67de353467dbe",
   "lastOpenFiles": [
     "Projects/学校/_tasks/内容要求.md",
     "Projects/工作/工作.md",
