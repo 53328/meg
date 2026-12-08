@@ -35,23 +35,6 @@
             }
           },
           {
-            "id": "411a855dc9e0c448",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/考公/考公.md"
-                },
-                "filePath": "Projects/考公/考公.md",
-                "anchor": "Projects/考公/考公.md"
-              },
-              "icon": "chart-gantt",
-              "title": "考公"
-            }
-          },
-          {
             "id": "6eb67de353467dbe",
             "type": "leaf",
             "state": {
@@ -86,7 +69,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -148,7 +131,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "374d85065b2ba576",
@@ -280,7 +264,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "411a855dc9e0c448",
+  "active": "1149c50f92d3e604",
   "lastOpenFiles": [
     "Projects/工作/工作.md",
     "行测/行测经验.md",
