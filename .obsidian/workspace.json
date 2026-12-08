@@ -25,6 +25,16 @@
             }
           },
           {
+            "id": "101696e38863130b",
+            "type": "leaf",
+            "state": {
+              "type": "pm-dashboard",
+              "state": {},
+              "icon": "chart-gantt",
+              "title": "项目"
+            }
+          },
+          {
             "id": "6eb67de353467dbe",
             "type": "leaf",
             "state": {
@@ -57,9 +67,22 @@
               "icon": "chart-gantt",
               "title": "学校"
             }
+          },
+          {
+            "id": "78333f3b960df608",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "projectPath": "Projects/学校/学校.md",
+                "parentId": "4cn22tjxmxd9egrx"
+              },
+              "icon": "square-check-big",
+              "title": "新任务"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -254,7 +277,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "f1c5d41901bdf5dd",
+  "active": "78333f3b960df608",
   "lastOpenFiles": [
     "Projects/工作/工作.md",
     "行测/行测经验.md",
