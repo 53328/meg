@@ -86,7 +86,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -280,7 +280,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "1149c50f92d3e604",
+  "active": "411a855dc9e0c448",
   "lastOpenFiles": [
     "Projects/工作/工作.md",
     "行测/行测经验.md",
