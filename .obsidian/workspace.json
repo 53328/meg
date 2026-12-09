@@ -25,7 +25,7 @@
             }
           },
           {
-            "id": "4ce46398c0f98c0e",
+            "id": "e6c86032afcc19a1",
             "type": "leaf",
             "state": {
               "type": "pm-task",
@@ -35,18 +35,6 @@
               },
               "icon": "square-check-big",
               "title": "新任务"
-            }
-          },
-          {
-            "id": "a34451fcf6d71454",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "filePath": "Projects/生活/_tasks/token管理.md"
-              },
-              "icon": "square-check-big",
-              "title": "token管理"
             }
           },
           {
@@ -278,8 +266,9 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "4ce46398c0f98c0e",
+  "active": "e6c86032afcc19a1",
   "lastOpenFiles": [
+    "Projects/生活/_tasks/longcat.md",
     "记录.md",
     "技术笔记-STM32-FM收音机.md",
     "Projects/生活/_tasks/Archive",
