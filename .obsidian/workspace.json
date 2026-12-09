@@ -8,13 +8,45 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7a2a8c3374496e18",
+            "id": "b13448c1fce4eadb",
             "type": "leaf",
             "state": {
-              "type": "pm-dashboard",
-              "state": {},
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/生活/生活.md"
+                },
+                "filePath": "Projects/生活/生活.md",
+                "anchor": "Projects/生活/生活.md"
+              },
               "icon": "chart-gantt",
-              "title": "项目"
+              "title": "生活"
+            }
+          },
+          {
+            "id": "4ce46398c0f98c0e",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "projectPath": "Projects/生活/生活.md",
+                "parentId": "xg8n92f7mxd9gxpn"
+              },
+              "icon": "square-check-big",
+              "title": "新任务"
+            }
+          },
+          {
+            "id": "a34451fcf6d71454",
+            "type": "leaf",
+            "state": {
+              "type": "pm-task",
+              "state": {
+                "filePath": "Projects/生活/_tasks/token管理.md"
+              },
+              "icon": "square-check-big",
+              "title": "token管理"
             }
           },
           {
@@ -50,19 +82,9 @@
               "icon": "chart-gantt",
               "title": "考公"
             }
-          },
-          {
-            "id": "e47f21ada2d91db3",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -256,8 +278,9 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "e47f21ada2d91db3",
+  "active": "4ce46398c0f98c0e",
   "lastOpenFiles": [
+    "记录.md",
     "技术笔记-STM32-FM收音机.md",
     "Projects/生活/_tasks/Archive",
     "Projects/考公/_tasks/找申论,大懒猫，柯南.md",
@@ -281,7 +304,6 @@
     "申论/大作文(不跑题+字数够=50分保底).md",
     "web未处理项目.md",
     "README.md",
-    "未命名.md",
     "技术笔记-Clippy汉化与远程推理.md",
     "Projects/生活/_tasks/github.md",
     "Projects/工作/_tasks/拿实习证明.md",
