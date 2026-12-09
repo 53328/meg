@@ -50,9 +50,19 @@
               "icon": "chart-gantt",
               "title": "考公"
             }
+          },
+          {
+            "id": "e47f21ada2d91db3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -114,8 +124,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "374d85065b2ba576",
@@ -208,8 +217,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           },
           {
@@ -247,12 +256,12 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "0b7290a5d437140c",
+  "active": "e47f21ada2d91db3",
   "lastOpenFiles": [
+    "技术笔记-STM32-FM收音机.md",
     "Projects/生活/_tasks/Archive",
     "Projects/考公/_tasks/找申论,大懒猫，柯南.md",
     "Projects/考公/_tasks/看安子视频总结行测.md",
-    "技术笔记-STM32-FM收音机.md",
     "Projects/学校/_tasks/开题报告定稿.md",
     "Projects/学校/_tasks/开题报告初稿.md",
     "Projects/学校/_tasks/开题报告骨架.md",
@@ -284,7 +293,6 @@
     "Projects/考公",
     "Projects/生活/_tasks",
     "Projects/生活",
-    "Projects",
     "未命名.canvas",
     "未命名 1.canvas"
   ]
