@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: "[[../测试|测试]]"
+projectId: "[[../生活|生活]]"
 parentId:
 id: "xg8n92f7mxd9gxpn"
 title: "token管理"
@@ -15,10 +15,14 @@ tags: []
 subtaskIds: ["[[github|github]]"]
 dependencies: []
 createdAt: "2026-12-07T12:43:14.219Z"
-updatedAt: "2026-12-07T12:43:14.219Z"
+updatedAt: "2026-12-09T06:22:07.701Z"
 ---
 
-Project: [[../测试|测试]]
+统一管理各类 API token / 密钥，避免过期失效。
+
+子任务：github。
+
+Project: [[../生活|生活]]
 
 ## Subtasks
 - [ ] [[github|github]]
