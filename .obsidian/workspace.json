@@ -8,36 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b13448c1fce4eadb",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/生活/生活.md"
-                },
-                "filePath": "Projects/生活/生活.md",
-                "anchor": "Projects/生活/生活.md"
-              },
-              "icon": "chart-gantt",
-              "title": "生活"
-            }
-          },
-          {
-            "id": "e6c86032afcc19a1",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "projectPath": "Projects/生活/生活.md",
-                "parentId": "xg8n92f7mxd9gxpn"
-              },
-              "icon": "square-check-big",
-              "title": "新任务"
-            }
-          },
-          {
             "id": "bd39f81a321bc6b9",
             "type": "leaf",
             "state": {
@@ -134,7 +104,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "374d85065b2ba576",
@@ -266,8 +237,9 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "e6c86032afcc19a1",
+  "active": "0b7290a5d437140c",
   "lastOpenFiles": [
+    "Projects/生活/_tasks/硅基.md",
     "Projects/生活/_tasks/longcat.md",
     "记录.md",
     "技术笔记-STM32-FM收音机.md",
@@ -295,7 +267,6 @@
     "README.md",
     "技术笔记-Clippy汉化与远程推理.md",
     "Projects/生活/_tasks/github.md",
-    "Projects/工作/_tasks/拿实习证明.md",
     "Projects/学校/_tasks",
     "Projects/学校",
     "Projects/工作/_tasks",
