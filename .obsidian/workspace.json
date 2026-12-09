@@ -4,28 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "00dcb5b362c51ad7",
+        "id": "2d25ccba221bc726",
         "type": "tabs",
         "children": [
           {
-            "id": "6eb67de353467dbe",
-            "type": "leaf",
-            "state": {
-              "type": "pm-project",
-              "state": {
-                "scope": {
-                  "kind": "project",
-                  "path": "Projects/工作/工作.md"
-                },
-                "filePath": "Projects/工作/工作.md",
-                "anchor": "Projects/工作/工作.md"
-              },
-              "icon": "chart-gantt",
-              "title": "工作"
-            }
-          },
-          {
-            "id": "640f948b67fec064",
+            "id": "7a2a8c3374496e18",
             "type": "leaf",
             "state": {
               "type": "pm-dashboard",
@@ -35,7 +18,7 @@
             }
           },
           {
-            "id": "f1c5d41901bdf5dd",
+            "id": "bd39f81a321bc6b9",
             "type": "leaf",
             "state": {
               "type": "pm-project",
@@ -50,9 +33,26 @@
               "icon": "chart-gantt",
               "title": "学校"
             }
+          },
+          {
+            "id": "0b7290a5d437140c",
+            "type": "leaf",
+            "state": {
+              "type": "pm-project",
+              "state": {
+                "scope": {
+                  "kind": "project",
+                  "path": "Projects/考公/考公.md"
+                },
+                "filePath": "Projects/考公/考公.md",
+                "anchor": "Projects/考公/考公.md"
+              },
+              "icon": "chart-gantt",
+              "title": "考公"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -247,8 +247,11 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "640f948b67fec064",
+  "active": "0b7290a5d437140c",
   "lastOpenFiles": [
+    "Projects/生活/_tasks/Archive",
+    "Projects/考公/_tasks/找申论,大懒猫，柯南.md",
+    "Projects/考公/_tasks/看安子视频总结行测.md",
     "技术笔记-STM32-FM收音机.md",
     "Projects/学校/_tasks/开题报告定稿.md",
     "Projects/学校/_tasks/开题报告初稿.md",
@@ -273,9 +276,6 @@
     "技术笔记-Clippy汉化与远程推理.md",
     "Projects/生活/_tasks/github.md",
     "Projects/工作/_tasks/拿实习证明.md",
-    "Projects/考公/_tasks/学校卷子.md",
-    "Projects/考公/_tasks/考后复盘.md",
-    "Projects/生活/_tasks/服务器管理.md",
     "Projects/学校/_tasks",
     "Projects/学校",
     "Projects/工作/_tasks",
