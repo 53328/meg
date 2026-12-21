@@ -35,18 +35,6 @@
             }
           },
           {
-            "id": "a5c5d0c442146de4",
-            "type": "leaf",
-            "state": {
-              "type": "pm-task",
-              "state": {
-                "filePath": "Projects/学校/_tasks/开题报告.md"
-              },
-              "icon": "square-check-big",
-              "title": "开题报告"
-            }
-          },
-          {
             "id": "92239a552724c28a",
             "type": "leaf",
             "state": {
@@ -255,7 +243,7 @@
       "margin-study:MarginStudy 学习工作区": false
     }
   },
-  "active": "a5c5d0c442146de4",
+  "active": "92239a552724c28a",
   "lastOpenFiles": [
     "开题报告-基于STM32的FM收音机.md",
     "开题资料-DeepSeek选题讨论.md",
