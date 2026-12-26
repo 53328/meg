@@ -64,15 +64,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "羊毛钱包.md",
-                "mode": "source",
+                "file": "AI与社会/后AI时代·研究索引.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "羊毛钱包"
+              "title": "后AI时代·研究索引"
             }
           }
         ],
@@ -272,11 +272,15 @@
   },
   "active": "e959d0887bc2f3b5",
   "lastOpenFiles": [
-    "web未处理项目.md",
-    "开题报告-基于STM32的FM收音机.md",
+    "AI与社会/后AI时代-原文评论与猜想.md",
     "开题资料-DeepSeek选题讨论.md",
+    "开题报告-基于STM32的FM收音机.md",
     "技术笔记-STM32-FM收音机.md",
     "技术笔记-Clippy汉化与远程推理.md",
+    "记录.md",
+    "国考后复盘.md",
+    "羊毛钱包.md",
+    "web未处理项目.md",
     "xingcezhenti-main/xingcezhenti-main/01-政治理论/2026年吉林省公务员录用考试《行测》题（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/05-判断推理/2025年重庆市定向选调优秀大学生到基层工作考试《行测》题.md",
     "xingcezhenti-main/xingcezhenti-main/README.md",
@@ -284,7 +288,6 @@
     "xingcezhenti-main/xingcezhenti-main/01-政治理论/2025年甘肃公务员录用考试《行测》题（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/01-政治理论/2025年重庆市公务员录用考试《行测》题（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/01-政治理论/2025年安徽省公务员录用考试《行测》题（网友回忆版）.md",
-    "记录.md",
     "xingcezhenti-main/xingcezhenti-main/90-图片/公式图/formula-ffe4c8acbaa95d71.png",
     "xingcezhenti-main/xingcezhenti-main/90-图片/公式图/formula-ffd4f02d6132905c.png",
     "xingcezhenti-main/xingcezhenti-main/90-图片/公式图/formula-ffcc60f150d4b4bd.png",
@@ -307,9 +310,6 @@
     "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年福建省公务员录用考试《行测》题（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年甘肃公务员录用考试《行测》题（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年湖南省公务员录用考试《行测》题（网友回忆版）.md",
-    "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年湖北省公务员录用考试《行测》题（网友回忆版）.md",
-    "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年海南省公务员录用考试《行测》题（网友回忆版）.md",
-    "xingcezhenti-main/xingcezhenti-main/06-资料分析/2026年浙江省公务员录用考试《行测》题（C类）（网友回忆版）.md",
     "xingcezhenti-main/xingcezhenti-main/③把我举报了？",
     "xingcezhenti-main/xingcezhenti-main/②还去小红书",
     "xingcezhenti-main/xingcezhenti-main/①哪个混蛋拿着我开源的项目去闲鱼小红书盈利，",
